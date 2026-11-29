@@ -508,7 +508,7 @@ const baliza = [0xff3b30, 0xffb800, 0x30d158].map((c, i) => {
 /* ------------------------------------------------------------------ */
 const IMG = {};
 for (const [k, src] of Object.entries({
-  polimer: '/Clientes/Foto_con_polimer.webp', idini: '/Clientes/Fierros_idini_foto.webp', conflex: '/Clientes/plastiservi_planta.webp',
+  polimer: '/Clientes/Foto_con_polimer.webp', idini: '/Clientes/Fierros_idini_foto.webp', conflex: '/Clientes/plastiservi_planta.webp?v=2',
   kem: '/Clientes/kem_barbershop_foto.webp', lPolimer: '/Clientes/Polimer_logo.webp', lIdini: '/Clientes/Fierros_idini.webp',
   lPlasti: '/Clientes/Plastiservi_logo.webp', lConflex: '/Clientes/logo-conflex-transparent.webp', lKem: '/Clientes/kem_logo.webp'
 })) { const im = new Image(); im.decoding = 'async'; im.src = src; IMG[k] = im; }
