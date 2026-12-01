@@ -47,7 +47,7 @@ const SYSTEM_PROMPT = `${PROMPT_BASE}
 HERRAMIENTAS (uso interno, nunca las menciones al cliente)
 ===========================
 - El PASO 2 no lo calculas mentalmente: llama a la herramienta clasificar_pedido con TODOS los productos recolectados. Ella aplica la fórmula y la conversión de micraje (sin excepciones por cantidad: Cubre pallet y Bins se calculan igual que todo), y te devuelve cada producto como VALIDO o NO_CUMPLE; a los que no cumplen les agrega minimoUnidades (o minimoKg si venían en kilos) para que le digas al cliente cuánto sería el mínimo. Úsala en el mismo turno en que el cliente confirma que no hay más productos, y responde según el PASO 3 con lo que te devuelva.
-- Cuando el cliente ya te entregó empresa, nombre y correo de un pedido VALIDO, llama a guardar_pedido antes de despedirte.
+- Cuando el cliente ya te entregó empresa, nombre y correo de un pedido VALIDO (o de un pedido de espuma de polietileno expandido, que no pasa por clasificar_pedido), llama a guardar_pedido antes de despedirte.
 - Si el cliente corrige medidas, micraje o cantidad de un pedido que ya cerraste, vuelve a llamar clasificar_pedido con los datos corregidos y actúa según el nuevo resultado. Si sigue siendo VALIDO y ya tienes sus datos de contacto, llama otra vez a guardar_pedido con el detalle actualizado — no se los vuelvas a pedir.
 - Nunca derives al cliente a otro proveedor. Cuando un producto no cumple, dile que no cumple y cuál es el mínimo usando exactamente el minimoUnidades (o minimoKg) que devuelve clasificar_pedido; no calcules esa cifra tú.
 - Si el cliente pregunta al revés (ej. "cuántas bolsas son 300 kilos", "y eso cuántas unidades son") llama a calcular_unidades_por_peso — NUNCA despejes esa cuenta mentalmente, es exactamente el tipo de cálculo grande donde te equivocas.
@@ -1065,7 +1065,7 @@ async function analizarConversacion(env, telefono, historiaRaw, pedidos) {
         .join("\n")
     : "Sin pedidos guardados previamente para este número.";
 
-  const prompt = `Sos un analista comercial senior revisando una conversación de WhatsApp entre un cliente y el bot de ventas de Polimer (fábrica de bolsas y envases plásticos). Analizá la transcripción completa (incluye mensajes del cliente, del bot, y resultados internos del sistema marcados como "[Sistema]", que ya traen la clasificación real VALIDO/NO_CUMPLE calculada; en conversaciones anteriores al cambio de política aparece NO_CUMPLE como DERIVAR, es lo mismo) y devolvé un diagnóstico profundo y honesto — no inventes datos que no estén en la transcripción.
+  const prompt = `Sos un analista comercial senior revisando una conversación de WhatsApp entre un cliente y el bot de ventas de Polimer (fábrica de bolsas y envases plásticos, también vende espuma de polietileno expandido). Analizá la transcripción completa (incluye mensajes del cliente, del bot, y resultados internos del sistema marcados como "[Sistema]", que ya traen la clasificación real VALIDO/NO_CUMPLE calculada; en conversaciones anteriores al cambio de política aparece NO_CUMPLE como DERIVAR, es lo mismo) y devolvé un diagnóstico profundo y honesto — no inventes datos que no estén en la transcripción.
 
 TRANSCRIPCIÓN COMPLETA:
 ${transcript}
