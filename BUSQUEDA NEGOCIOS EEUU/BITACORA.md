@@ -1019,3 +1019,7 @@ URLs revisadas:
 ## 2026-12-10 – Prospección Recepcia
 - Leads: 15 (calidad baja-media; solo snippets, todo no verificado). Rubros: estética x3, veterinaria x4, peluquería x3, gimnasio/entrenamiento x2, kinesiología x1, dental x2. Ciudades: La Serena, Rancagua. Sin resultados útiles: talleres mecánicos La Serena (solo avisos/software).
 - URLs: https://www.fresha.com/lp/en/bt/hair-salons/in/cl-rancagua, https://agendapro.com/mp/cl/veterinarias-la-serena, https://agendapro.com/mp/cl/veterinarias-coquimbo, https://agendapro.com/mp/cl/centros-estetica-la-serena, https://agendapro.com/mp/cl/gimnasios-rancagua, https://agendapro.com/mp/cl/entrenamiento-rancagua, https://www.doctoralia.cl/clinicas/centro-kinefix, https://www.doctoralia.cl/dentista/rancagua, https://mercantil.com/peluquerias/rancagua/ohiggins/2713
+
+## 2026-12-11 – Prospección Recepcia
+- Leads: 15 (calidad baja-media; solo snippets de directorio, todo no verificado). Rubros: veterinaria x5, estética x4, kinesiología x2, peluquería/barbería x2, dental x1, taller x0 (Chillán sin resultados útiles). Ciudades: Talca, Osorno, Puerto Montt, Arica, Valdivia.
+- URLs: https://www.doctoralia.cl/dentista/talca, https://www.doctoralia.cl/kinesiologo/osorno, https://agendapro.com/mp/cl/urgencia-puerto-montt, https://agendapro.com/mp/cl/barberias-arica, https://agendapro.com/mp/cl/centros-estetica-valdivia, https://agendapro.com/site/cl/roaz/3075
