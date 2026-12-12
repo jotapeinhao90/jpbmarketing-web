@@ -1023,3 +1023,7 @@ URLs revisadas:
 ## 2026-12-11 – Prospección Recepcia
 - Leads: 15 (calidad baja-media; solo snippets de directorio, todo no verificado). Rubros: veterinaria x5, estética x4, kinesiología x2, peluquería/barbería x2, dental x1, taller x0 (Chillán sin resultados útiles). Ciudades: Talca, Osorno, Puerto Montt, Arica, Valdivia.
 - URLs: https://www.doctoralia.cl/dentista/talca, https://www.doctoralia.cl/kinesiologo/osorno, https://agendapro.com/mp/cl/urgencia-puerto-montt, https://agendapro.com/mp/cl/barberias-arica, https://agendapro.com/mp/cl/centros-estetica-valdivia, https://agendapro.com/site/cl/roaz/3075
+
+## 2026-12-12 – Prospección Recepcia
+- Leads: 15 (calidad baja-media; solo snippets de directorio, todo no verificado). Rubros: dental x4, psicología x5, gimnasio/centro deportivo x6. Ciudades: Copiapó, Curicó/Maule. Sin resultados útiles: talleres Los Ángeles.
+- URLs: https://agendapro.com/mp/cl/clinicas-region-de-atacama, https://www.doctoralia.cl/dentista/copiapo, https://www.doctoralia.cl/psicologo/copiapo, https://agendapro.com/mp/cl/zumba-region-del-maule, https://agendapro.com/mp/cl/crossfit-region-del-maule, https://bienestar.pjud.cl/wp-content/uploads/documentos/contenidos-hijos/Listado-de-Convenios-Deportivos-y-Recreacionales-10.pdf, https://www.crossfit.com/gym/12515/pura-sangre-crossfit
