@@ -1047,3 +1047,7 @@ URLs revisadas:
 ## 2026-12-17 – Prospección Recepcia
 - Leads: 15 (calidad baja-media; solo snippets de directorio, todo no verificado; sin teléfonos públicos). Rubros: psicología x5, peluquería/salón x5, kinesiología x5. Ciudades: Rancagua, Iquique, Talca.
 - URLs: https://agendapro.com/mp/cl/psicologia-rancagua, https://agendapro.com/site/cl/psasilvar00gmailcom/11831, https://www.doctoralia.cl/psicologo/rancagua, https://agendapro.com/mp/cl/peinado-iquique, https://agendapro.com/mp/cl/pl/peluqueria-anita-iquique/216533, https://agendapro.com/mp/cl/pl/salon-de-belleza-studio-imagen-iquique/35125, https://agendapro.com/mp/cl/kinesiologia-particular-talca, https://agendapro.com/mp/cl/consulta-fisioterapia-talca, https://www.doctoralia.cl/clinicas/kine-sport-spa, https://www.doctoralia.cl/clinicas/kinesioterapia-talca
+
+## 2026-12-18 – Prospección Recepcia
+- Leads: 15 (calidad baja-media; solo fichas de directorio, no verificado; sin teléfonos). Rubros: nutrición x5 (Temuco), fonoaudiología x5 (Concepción), podología x5 (La Serena). Inmobiliarias de La Serena revisadas pero descartadas (solo portales, sin contacto verificable).
+- URLs: https://www.doctoralia.cl/nutricionista/temuco, https://www.doctoralia.cl/fonoaudiologo/concepcion, https://www.doctoralia.cl/podologo/la-serena, https://agendapro.com/mp/cl/asesoria-nutricional-temuco, https://www.yapo.cl/bienes-raices/coquimbo.187, https://www.portalinmobiliario.com/la-serena-coquimbo
