@@ -1051,3 +1051,7 @@ URLs revisadas:
 ## 2026-12-18 – Prospección Recepcia
 - Leads: 15 (calidad baja-media; solo fichas de directorio, no verificado; sin teléfonos). Rubros: nutrición x5 (Temuco), fonoaudiología x5 (Concepción), podología x5 (La Serena). Inmobiliarias de La Serena revisadas pero descartadas (solo portales, sin contacto verificable).
 - URLs: https://www.doctoralia.cl/nutricionista/temuco, https://www.doctoralia.cl/fonoaudiologo/concepcion, https://www.doctoralia.cl/podologo/la-serena, https://agendapro.com/mp/cl/asesoria-nutricional-temuco, https://www.yapo.cl/bienes-raices/coquimbo.187, https://www.portalinmobiliario.com/la-serena-coquimbo
+
+## 2026-12-19 – Prospección Recepcia
+- Leads: 15 (calidad media; fichas/sitios públicos, no verificado). Rubros: talleres mecánicos x5 (Ñuñoa), veterinaria x5 (San Bernardo), kinesiología x5 (Maipú). Ciudades: Santiago (Ñuñoa, Maipú), San Bernardo. Puerto Montt, Valdivia y Osorno revisados pero ya muy cubiertos.
+- URLs: https://www.copenhague.cl/grac-mantencionoktrue, https://www.frenosavello.cl/sucursales, https://bosscarcenter.cl/, https://gbperformance.cl/pages/taller-motos-nunoa, https://mecanico247.com/comunas/nunoa, https://veterinaria.drajo.cl/, https://www.veterinarialosquillayes.cl/comunas/san-bernardo.html, https://agendapro.com/site/cl/provetfans/452527, https://consultakinesica.cl/, https://kinesiologiaavanzada.cl/, https://kinesiologiakbody.cl/, https://partnerkine.cl/, https://medfit.cl/horario/
