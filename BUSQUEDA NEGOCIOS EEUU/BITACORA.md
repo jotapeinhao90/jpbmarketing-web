@@ -1075,3 +1075,7 @@ URLs revisadas:
 ## 2026-12-24 – Prospección Recepcia
 - Leads: 15 (calidad baja-media; solo snippets, no verificado; sin teléfonos). Rubros: clínica dental/odontología x8, veterinaria x2, psicología x5. Ciudades: Los Ángeles, Linares/Villa Alegre. Excluidos duplicados ya listados (Salud Dent, Hoffmann, C. Chávez).
 - URLs: https://www.doctoralia.cl/dentista/los-angeles, https://www.doctoralia.cl/psicologo/los-angeles, https://www.2x3.cl/servicios/veterinario/provincia-linares, https://agendapro.com/mp/cl/pl/dental-frontera/221407, https://agendapro.com/mp/cl/pl/esthetic-pro-dental/217759, https://agendapro.com/mp/cl/pl/clinica-muhan/217663, https://agendapro.com/mp/cl/pl/puntovet-consulta-veterinaria-cirugia-mascotas-vacunacion-servicio-a-domicilio-linares/35994, https://agendapro.com/mp/cl/pl/huellas-alegres-villa-alegre/41786
+
+## 2026-12-25 – Prospección Recepcia
+- Leads: 15 (calidad baja-media; solo snippets de directorio, no verificado; sin teléfonos). Rubros: kinesiología x6 (Curicó), veterinaria x7 (Chillán x2, Arica x5), clínica dental x2 (Chillán). Ciudades: Chillán, Arica, Curicó.
+- URLs: https://www.doctoralia.cl/dentista/chillan, https://agendapro.com/mp/cl/higiene-dental-chillan, https://agendapro.com/mp/cl/pl/pet-arica-arica/33184, https://agendapro.com/mp/cl/pl/econovet-arica/33186, https://www.doctoralia.cl/clinicas/kinesiologia/curico, https://agendapro.com/mp/cl/kinesiologia-curico, https://agendapro.com/mp/cl/pl/veterinaria-mundomascota-chillan/34025, https://agendapro.com/mp/cl/pl/agricola-veterinaria-dr-quiti-chillan/34024
