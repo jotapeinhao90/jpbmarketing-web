@@ -1095,3 +1095,7 @@ URLs revisadas:
 ## 2026-12-29 – Prospección Recepcia
 - Leads: 15 (calidad baja-media; snippets de directorio, no verificado; sin teléfonos). Rubros: clínica dental x11, veterinaria x2, barbería x1, vet/peluquería. Ciudades: Talagante (4), San Felipe (5), Angol (6). Talca/Iquique/Rancagua omitidas por duplicados.
 - URLs: https://agendapro.com/mp/cl/odontologia-general-talagante, https://agendapro.com/mp/cl/pl/valle-dent-talagante/39480, https://agendapro.com/mp/cl/clinicas-san-felipe, https://www.doctoralia.cl/dentista/san-felipe, https://agendapro.com/mp/cl/pl/veterinaria-la-granjita-angol/32878, https://agendapro.com/mp/cl/pl/dental-pro-angol/32886, https://agendapro.com/mp/cl/tinte-barba-angol, https://www.doctoralia.cl/clinicas/clinica-nahuelbuta
+
+## 2026-12-30 – Prospección Recepcia
+- Leads: 15 (calidad baja-media; snippets de directorio, no verificado; sin teléfonos). Rubros: barbería/peluquería x6, veterinaria x2, estética x2, dental x3, kinesiología x1, otros x1. Ciudades: Castro (4), La Calera (5), Quillota (3), Coronel/Lota (3).
+- URLs: https://agendapro.com/mp/cl/clinicas-castro, https://agendapro.com/mp/cl/tratamiento-reductivo-castro, https://agendapro.com/mp/cl/corte-masculino-la-calera, https://agendapro.com/mp/cl/corte-con-visagismo-la-calera, https://agendapro.com/mp/cl/corte-masculino-quillota, https://agendapro.com/mp/cl/barba-quillota, https://agendapro.com/mp/cl/terapia-coronel, https://www.doctoralia.cl/lota, https://www.doctoralia.cl/clinicas/dentalmed, https://www.doctoralia.cl/psicologo/coronel
